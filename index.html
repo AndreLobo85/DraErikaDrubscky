@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error": "#ba1a1a",
+                    "outline-variant": "#c5c6cf",
+                    "outline": "#75777f",
+                    "secondary-fixed-dim": "#eabf91",
+                    "surface-container-highest": "#e2e2e4",
+                    "on-secondary-fixed-variant": "#5f411e",
+                    "secondary-fixed": "#ffddbb",
+                    "surface-tint": "#4f5e81",
+                    "on-surface-variant": "#45464e",
+                    "surface-container-high": "#e8e8ea",
+                    "surface-bright": "#f9f9fb",
+                    "tertiary-container": "#342918",
+                    "primary-fixed-dim": "#b7c6ee",
+                    "on-tertiary-container": "#a18f79",
+                    "tertiary-fixed": "#f4dfc6",
+                    "background": "#f9f9fb",
+                    "on-tertiary": "#ffffff",
+                    "surface-container": "#eeeef0",
+                    "surface": "#f9f9fb",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "on-surface": "#1a1c1d",
+                    "on-tertiary-fixed-variant": "#524532",
+                    "tertiary-fixed-dim": "#d7c4ab",
+                    "inverse-surface": "#2f3132",
+                    "inverse-on-surface": "#f0f0f2",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed-variant": "#384668",
+                    "secondary-container": "#ffd2a4",
+                    "primary-container": "#1b2a4a",
+                    "primary-fixed": "#d9e2ff",
+                    "inverse-primary": "#b7c6ee",
+                    "secondary": "#795833",
+                    "surface-container-low": "#f3f3f5",
+                    "tertiary": "#1e1506",
+                    "primary": "#041534",
+                    "on-tertiary-fixed": "#241a0a",
+                    "on-primary-container": "#8392b7",
+                    "on-error-container": "#93000a",
+                    "on-primary-fixed": "#0a1a3a",
+                    "on-secondary-fixed": "#2b1700",
+                    "surface-variant": "#e2e2e4",
+                    "on-secondary-container": "#7a5833",
+                    "error-container": "#ffdad6",
+                    "on-background": "#1a1c1d",
+                    "surface-dim": "#d9dadc",
+                    "on-error": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(4, 21, 52, 0.85) 0%, rgba(27, 42, 74, 0.7) 100%);
+        }
+        .clinical-shadow {
+            box-shadow: 0px 20px 40px rgba(27, 42, 74, 0.06);
+        }
+        .ghost-border {
+            border: 1px solid rgba(197, 198, 207, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- Header / TopNavBar -->
+<nav class="fixed top-0 w-full z-50 glass-nav shadow-sm transition-colors duration-300">
+<div class="flex justify-between items-center px-6 md:px-12 py-4 w-full max-w-full">
+<span class="text-xl font-headline italic tracking-tighter text-primary">Dra. Erika Drubscky Medici</span>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-primary font-semibold border-b border-secondary/50 pb-1 font-label uppercase tracking-widest text-xs" href="#">Inicio</a>
+<a class="text-primary/60 hover:text-primary font-label uppercase tracking-widest text-xs transition-transform duration-200 hover:scale-105" href="#sobre">Sobre</a>
+<a class="text-primary/60 hover:text-primary font-label uppercase tracking-widest text-xs transition-transform duration-200 hover:scale-105" href="#tratamentos">Tratamentos</a>
+<a class="text-primary/60 hover:text-primary font-label uppercase tracking-widest text-xs transition-transform duration-200 hover:scale-105" href="#resultados">Resultados</a>
+<a class="text-primary/60 hover:text-primary font-label uppercase tracking-widest text-xs transition-transform duration-200 hover:scale-105" href="#contato">Contato</a>
+</div>
+<button class="bg-primary hover:scale-105 transition-all duration-200 text-on-primary px-6 py-2 rounded-full font-label text-xs uppercase tracking-widest active:scale-95">Agendar</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative h-screen flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="High-end modern dental clinic" class="w-full h-full object-cover" data-alt="Ultra-modern clinical interior with minimalist white furniture, soft warm lighting, and luxury architectural details in a high-end medical suite" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBfMktfEmDotWs3P4X3rW2FBIvB97k0D_PEbLP2Iftzw17Z9tdyk3_B8qpasHdhto6x12RA3wSesPTJ7x3ychykqa3kHXjgNfL-ZEfiBmYAjQwafPU9X8hwEYO17KZ1lCFjjp1UCqSbaxfDBCmm5bbmEoRYBCu1qETNhdcrdVMtiUPlZpR6UCdDDhotFg_zxuv7_B9bLjeM0ytI8h6jrFlCKttEBwX70RG5T9rva8Rjfg-aBlth9EvX0zuGSKK59CIoWqf5uWzLu9h"/>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="container mx-auto px-6 md:px-12 relative z-10">
+<div class="max-w-3xl">
+<h1 class="text-5xl md:text-7xl font-headline text-on-primary mb-6 leading-tight">Sua Beleza Natural, Elevada.</h1>
+<p class="text-lg md:text-xl text-on-primary-container mb-10 font-light max-w-2xl leading-relaxed">Harmonizacao facial e odontologia estetica com tecnica refinada e resultado natural em Belo Horizonte.</p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-primary-container hover:scale-105 transition-all text-on-primary px-8 py-4 rounded-full font-label uppercase tracking-widest text-sm clinical-shadow">Agende sua Consulta</button>
+<button class="bg-transparent border border-on-primary-container hover:bg-on-primary-container/10 transition-all text-on-primary px-8 py-4 rounded-full font-label uppercase tracking-widest text-sm backdrop-blur-sm">Conheca os Tratamentos</button>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-24 bg-surface" id="sobre">
+<div class="container mx-auto px-6 md:px-12">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<div class="aspect-[4/5] rounded-2xl overflow-hidden clinical-shadow">
+<img alt="Dra. Erika Drubscky Medici" class="w-full h-full object-cover" data-alt="Professional portrait of a female dentist in white clinical attire smiling confidently in a bright high-end dental office environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVHtGP4rioXz-iTTzWyu6jWIBlPETU49BA6HmJ5xbcdYhXXf6Kg-vvIEZDZhuly1YpB1eJ1wuD7LJjNjBTM2pwC7RjenhSy1Le6h7UfeNFqlF41CoMyvbSLKpSZ5ToYUDJ6Q-0NX-6bBx2_koFFJ2ZYDZuuqHAssoM3Z_NHMyc3TM7ya1F7rezcXyLuqU6OI6nK7L5O2kDkMjpjX7aGc-QOpzwlE2J-5hr9T_ry7TR37Sxpr-PpKqzhMALg2E35WIw2fVmhpf0Qp0Q"/>
+</div>
+<div class="absolute -bottom-8 -right-8 w-48 h-48 bg-secondary-fixed-dim rounded-2xl -z-10 opacity-30"></div>
+</div>
+<div>
+<span class="font-label text-secondary uppercase tracking-[0.3em] text-xs mb-4 block">A Especialista</span>
+<h2 class="text-4xl font-headline text-primary mb-8">Sobre a Dra. Erika</h2>
+<div class="space-y-6 text-on-surface-variant leading-relaxed text-lg">
+<p>Dra. Erika Drubscky Medici e cirurgia-dentista especializada em harmonizacao facial e estetica dental. Com anos de experiencia, combina tecnica apurada e olhar artistico para resultados naturais e harmonicos.</p>
+<p>Acreditamos que a verdadeira beleza reside no equilibrio. Cada procedimento e planejado de forma personalizada, respeitando a anatomia e a essencia de cada paciente em nosso consultorio em Belo Horizonte, MG.</p>
+</div>
+<div class="mt-10 flex gap-8">
+<div>
+<span class="block text-2xl font-headline text-primary">10+</span>
+<span class="text-xs font-label uppercase tracking-widest text-secondary">Anos de Experiencia</span>
+</div>
+<div class="w-px h-12 bg-outline-variant/30"></div>
+<div>
+<span class="block text-2xl font-headline text-primary">2k+</span>
+<span class="text-xs font-label uppercase tracking-widest text-secondary">Pacientes Atendidos</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-24 bg-surface-container-low" id="tratamentos">
+<div class="container mx-auto px-6 md:px-12">
+<div class="text-center mb-16">
+<span class="font-label text-secondary uppercase tracking-[0.3em] text-xs mb-4 block">Nossos Servicos</span>
+<h2 class="text-4xl font-headline text-primary">Excelencia em cada detalhe</h2>
+</div>
+<!-- Bento Grid Layout for Services -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Harmonizacao Featured -->
+<div class="md:col-span-2 bg-surface-container-lowest p-10 rounded-full-none rounded-xl clinical-shadow group overflow-hidden relative">
+<div class="relative z-10">
+<h3 class="text-2xl font-headline text-primary mb-4">Harmonizacao Facial</h3>
+<p class="text-on-surface-variant mb-8 max-w-md">Equilibrio e simetria atraves de tecnicas minimamente invasivas que realcam sua estrutura facial natural.</p>
+<ul class="space-y-4">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-medium">Botox: Suavizacao de linhas de expressao</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-medium">Preenchimento Labial: Volume e contorno</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-medium">Harmonizacao: Simetria personalizada</span>
+</li>
+</ul>
+</div>
+<span class="absolute top-0 right-0 p-12 text-9xl opacity-5 font-serif italic text-primary select-none">H</span>
+</div>
+<!-- Porcelain Veneers -->
+<div class="bg-primary-container p-10 rounded-xl clinical-shadow text-on-primary flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-secondary-fixed-dim text-4xl mb-6">workspace_premium</span>
+<h3 class="text-2xl font-headline mb-4">Facetas de Porcelana</h3>
+<p class="text-on-primary-container text-sm leading-relaxed">A transformacao definitiva para um sorriso perfeito, duradouro e com textura natural.</p>
+</div>
+<a class="mt-8 text-secondary-fixed-dim font-label text-xs uppercase tracking-widest flex items-center gap-2" href="#">Saiba Mais <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+<!-- Tooth Whitening -->
+<div class="bg-surface-container-lowest p-8 rounded-xl ghost-border hover:shadow-lg transition-all">
+<span class="material-symbols-outlined text-secondary text-3xl mb-4">flare</span>
+<h4 class="text-xl font-headline text-primary mb-2">Clareamento Dental</h4>
+<p class="text-on-surface-variant text-sm">Dentes brancos e radiantes com tecnologia de ponta para sua seguranca.</p>
+</div>
+<!-- Restorations -->
+<div class="bg-surface-container-lowest p-8 rounded-xl ghost-border hover:shadow-lg transition-all">
+<span class="material-symbols-outlined text-secondary text-3xl mb-4">biotech</span>
+<h4 class="text-xl font-headline text-primary mb-2">Restauracoes Esteticas</h4>
+<p class="text-on-surface-variant text-sm">Reconstrucao natural mantendo a funcionalidade e a estetica original.</p>
+</div>
+<!-- Orthodontics -->
+<div class="bg-surface-container-lowest p-8 rounded-xl ghost-border hover:shadow-lg transition-all">
+<span class="material-symbols-outlined text-secondary text-3xl mb-4">grid_view</span>
+<h4 class="text-xl font-headline text-primary mb-2">Ortodontia</h4>
+<p class="text-on-surface-variant text-sm">Alinhamento preciso com aparelhos metalicos ou de porcelana estetica.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Results Section -->
+<section class="py-24 bg-surface" id="resultados">
+<div class="container mx-auto px-6 md:px-12">
+<div class="flex justify-between items-end mb-16">
+<div>
+<span class="font-label text-secondary uppercase tracking-[0.3em] text-xs mb-4 block">Casos Clinicos</span>
+<h2 class="text-4xl font-headline text-primary">Resultados Reais</h2>
+</div>
+<p class="max-w-xs text-on-surface-variant text-sm hidden md:block">Transformacoes reais focadas na naturalidade e na satisfacao de nossas pacientes.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Result Card 1 -->
+<div class="ghost-border p-2 rounded-2xl bg-white overflow-hidden">
+<div class="grid grid-cols-2 gap-2">
+<div class="relative">
+<img alt="Before" class="w-full aspect-square object-cover" data-alt="Close-up clinical before photo of a person facial profile focusing on skin texture and subtle aging lines" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZJZXxG83r8SzIDo7qmN2g7V0wlEH6n9oSHbiOOLnsVUKtmCGxNbYB7b6Nb2bUPZpciNwzujepm1ToMEmRhYANlShxHtZmSYz5eXVnL9yskIypAMb51kg-zuMLoIC3-VJHgbnz691DaUofY_uFwGbOAL3Y-tK0KP1nAGHujKtVQYhKTbJ0GLT0b2fvNR18-z49OjPe6DCg7rK44cNDKkp_eiF6Rv9D5D5ZcoA1_GE8VzvxqXqYjXCqiXll-83TXW59RWX_L1I6Qvfb"/>
+<span class="absolute bottom-4 left-4 bg-surface-dim/80 backdrop-blur-md px-3 py-1 font-label text-[10px] uppercase tracking-widest text-primary">Antes</span>
+</div>
+<div class="relative">
+<img alt="After" class="w-full aspect-square object-cover" data-alt="Close-up clinical after photo of the same person showing smoother skin and lifted facial contours with natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpI-MsuiYZccjGqYEU_N9lmjaTgutjSTNeqGOzHGVjQurT3X6QrFCw8R8RbQSRnV3HAiO4Coj99NlfirM4J8WnY5Cnr1EM8tNIqavPRbkB1JYwBmczV-sJP7P3BI754Zw7Q8cdLy_sSz22dIL0X6BlYKKVd9zpOP6dP2_NvnGupam8jVvjWScfWC2aIDaEhDPnFMMcSL1svmwfYBL0LBW8EoEZ_kJ5n_LWOHfV5tNsrlOclgNiQaHYH-_SnZ0FlDU9lbpTUx4i5YCg"/>
+<span class="absolute bottom-4 left-4 bg-primary-container/80 backdrop-blur-md px-3 py-1 font-label text-[10px] uppercase tracking-widest text-on-primary">Depois</span>
+</div>
+</div>
+</div>
+<!-- Result Card 2 -->
+<div class="ghost-border p-2 rounded-2xl bg-white overflow-hidden">
+<div class="grid grid-cols-2 gap-2">
+<div class="relative">
+<img alt="Before" class="w-full aspect-square object-cover" data-alt="Detailed close-up of a patient's smile before orthodontic treatment showing minor misalignment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAc8sJC4PSVWOwDBeXXHq_8QCB0X4mUO6dn4VFSgthwPwB6g00OlRBMUuP1nJJPrLG6Bxfn2kCY_9psvlwkMSjyL8fsIFb7XTrHpJwzUkzmjBUeeSEL_pfudEsBxY9epdxL0D84LBCX9qYu_Ji-1capVgzZL2PwF54Gei9etYdW3hUe5ZDlDpbFc0WiAXSl62wxKD0bYlDi7Jl_XVaUIAdMDbAvcQTGLRvxTMbXmnr8D-cOYRFim2G8f4upBNiM2y5LCXanfQhqNYpX"/>
+<span class="absolute bottom-4 left-4 bg-surface-dim/80 backdrop-blur-md px-3 py-1 font-label text-[10px] uppercase tracking-widest text-primary">Antes</span>
+</div>
+<div class="relative">
+<img alt="After" class="w-full aspect-square object-cover" data-alt="Detailed close-up of the same patient's smile after treatment with perfectly aligned white teeth" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBpqZD7RSgrZD59LWrmepoGasQpw6uCK-NffIe48ysklFf8Ia7hMhiFDnBXhj-6ZfyEEhNiLNAc8CnKwrWXzqW4WEauxdQegYSKx_0MCnMFs0nxsgW_fhsEB1yuR9NrK5tKEeXOEPTgGs_Z_TTRjyR__nvkveVO5aSQhjSPX1KbjWyC2KavUpn7KUwD7LTSn1Ot6FBIZrm9zfl6kondjRf06kovSJn8GJyxFi4dYNSKRyrmLfM5Mb91dSGvsKfcLxSu87nu5whr13j"/>
+<span class="absolute bottom-4 left-4 bg-primary-container/80 backdrop-blur-md px-3 py-1 font-label text-[10px] uppercase tracking-widest text-on-primary">Depois</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="py-24 bg-surface-bright">
+<div class="container mx-auto px-6 md:px-12">
+<div class="text-center mb-16">
+<span class="font-label text-secondary uppercase tracking-[0.3em] text-xs mb-4 block">Depoimentos</span>
+<h2 class="text-4xl font-headline text-primary">O que dizem minhas pacientes</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Testimonial 1 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl clinical-shadow border-t-4 border-secondary/20">
+<div class="flex gap-1 text-secondary-fixed-dim mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic text-on-surface-variant mb-8 leading-relaxed">"Fiz harmonizacao com a Dra. Erika e amei! O resultado ficou super natural, exatamente como eu queria. Ela e muito atenciosa e detalhista."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-secondary-container/30 flex items-center justify-center text-secondary font-bold">M</div>
+<span class="font-headline text-primary">Mariana Silva</span>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl clinical-shadow border-t-4 border-secondary/20">
+<div class="flex gap-1 text-secondary-fixed-dim mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic text-on-surface-variant mb-8 leading-relaxed">"O atendimento e impecavel e o consultorio e lindo. O clareamento dental superou minhas expectativas, dentes brancos sem sensibilidade."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-secondary-container/30 flex items-center justify-center text-secondary font-bold">A</div>
+<span class="font-headline text-primary">Ana Paula R.</span>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl clinical-shadow border-t-4 border-secondary/20">
+<div class="flex gap-1 text-secondary-fixed-dim mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="italic text-on-surface-variant mb-8 leading-relaxed">"Dra. Erika tem maos de fada. Coloquei facetas de porcelana e meu sorriso mudou completamente, mas ainda parece meu. Recomendo muito!"</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-secondary-container/30 flex items-center justify-center text-secondary font-bold">C</div>
+<span class="font-headline text-primary">Camila Oliveira</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Banner -->
+<section class="relative py-20 bg-primary-container text-on-primary overflow-hidden" id="contato">
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<div class="absolute top-0 right-0 w-96 h-96 bg-secondary rounded-full blur-[120px]"></div>
+</div>
+<div class="container mx-auto px-6 md:px-12 relative z-10">
+<div class="flex flex-col md:flex-row justify-between items-center gap-12">
+<div class="text-center md:text-left">
+<h2 class="text-4xl font-headline mb-4">Agende sua avaliacao</h2>
+<p class="text-on-primary-container text-lg">Inicie sua jornada para a melhor versao de si mesma.</p>
+</div>
+<div class="flex flex-col items-center md:items-end gap-4">
+<button class="bg-secondary text-white px-10 py-5 rounded-full font-label uppercase tracking-widest text-sm hover:scale-105 transition-all shadow-xl">WhatsApp: (31) 99999-9999</button>
+<div class="flex items-center gap-6 text-on-primary-container">
+<a class="flex items-center gap-2 hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined">camera_enhance</span>
+<span class="font-label text-xs uppercase tracking-widest">@dra.erikadrubscky</span>
+</a>
+<a class="flex items-center gap-2 hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined">location_on</span>
+<span class="font-label text-xs uppercase tracking-widest" data-location="Belo Horizonte MG">Belo Horizonte MG</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-slate-50 py-16 px-6 md:px-12 w-full">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 items-start max-w-7xl mx-auto">
+<div>
+<span class="text-lg font-headline text-primary mb-6 block">Dra. Erika Drubscky Medici</span>
+<p class="text-slate-500 font-body text-sm tracking-wide manrope leading-relaxed">Harmonizacao Facial &amp; Odontologia Estetica. Especialista em sorrisos e auto-estima em Belo Horizonte.</p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label uppercase tracking-widest text-xs text-primary font-bold">Links Rapidos</h4>
+<a class="text-slate-500 hover:text-secondary transition-colors font-body text-sm manrope" href="#">Termos de Uso</a>
+<a class="text-slate-500 hover:text-secondary transition-colors font-body text-sm manrope" href="#">Politica de Privacidade</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label uppercase tracking-widest text-xs text-primary font-bold">Social</h4>
+<a class="text-slate-500 hover:text-secondary transition-colors font-body text-sm manrope" href="#">Instagram</a>
+<a class="text-slate-500 hover:text-secondary transition-colors font-body text-sm manrope" href="#">WhatsApp</a>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-16 pt-8 border-t border-slate-200">
+<p class="text-slate-400 font-body text-xs manrope text-center">© 2024 Dra. Erika Drubscky Medici. Harmonizacao Facial &amp; Odontologia Estetica.</p>
+</div>
+</footer>
+</body></html>
